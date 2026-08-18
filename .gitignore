@@ -1,0 +1,12 @@
+# 数据（可自行下载）
+data/
+
+# 训练产物（可重新生成）
+model.pth
+
+# 生成的演示图片
+*.png
+
+# Python 缓存
+__pycache__/
+*.pyc
